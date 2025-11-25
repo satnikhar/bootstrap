@@ -1,0 +1,133 @@
+*{ padding:0;
+    margin:0;
+    font-family: Georgia, 'Times New Roman', Times, serif;    
+}
+body{
+  background-color: aliceblue;
+
+}
+.selector-for-some-widget {
+  box-sizing: content-box;
+}
+
+
+.titlespan{
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+.nav-item {
+  margin-left: 100px;
+  color: aliceblue;
+  
+} 
+  
+.nav-item:hover{
+    /* transform: scale(1, 1); */
+    background-color: rgb(69, 216, 221);
+    font-size: 105%;
+    
+  }
+  
+
+.card-title{
+  box-shadow: 2px 2px 4px gray;
+}
+.card-body{
+  box-shadow: 2px 3px 4px gray;
+}
+.card{
+  box-shadow: 2px 2px 3px rgb(184, 181, 181);
+}
+#contactContainer{
+  box-shadow: 3px 3px 6px gray;
+
+}
+
+.card{
+  height: 650px;
+  text-align: justify;
+}
+
+@media only screen and (min-width: 800px){
+
+.card-text{
+    overflow-y: scroll;
+  }
+}
+.carousel-item img {
+  width: 100%;
+  height: 500px;
+  object-fit:fill;
+  background-size: cover;
+   
+}
+.card-body p{
+height: 250px;
+
+
+}
+
+#aboutdivrow{
+    width:100%;
+    height: 400px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+#firstdiv{
+    width: 300px;
+    height: 200px;
+    margin: 15px;
+}
+#seconddiv{
+    width: 500px;
+    height: 400px;
+    overflow-y: scroll;
+    margin: 20px;
+    
+}
+#seconddiv p{
+    text-align: justify;
+}
+#thirddiv{
+    width: 300px;
+    height: 400px;
+    margin: 15px;
+}
+
+body,
+.website-counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+body {
+  height: 100vh;
+}
+
+/* Styles for website counter container */
+.website-counter {
+  background-color: #ff4957;
+  height: 50px;
+  width: 80px;
+  color: white;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 25px;
+   margin-top: 10px;
+} 
+
+/* Styles for reset button */
+#reset {
+  margin-top: 20px;
+  background-color: #008cba;
+  cursor: pointer;
+  font-size: 18px;
+  padding: 8px 20px;
+  color: white;
+  border: 0;
+}
